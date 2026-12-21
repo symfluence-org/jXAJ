@@ -19,7 +19,11 @@ from jxaj.parameters import (
     PARAM_BOUNDS,
     enforce_ki_kg_constraint,
 )
-from .._symfluence_compat import BaseParameterManager, get_snow17_bounds, get_xinanjiang_bounds
+from symfluence.core.calibration.parameters.base_parameter_manager import BaseParameterManager
+from symfluence.core.calibration.parameters.parameter_bounds_registry import (
+    get_snow17_bounds,
+    get_xinanjiang_bounds,
+)
 
 
 class XinanjiangParameterManager(BaseParameterManager):
