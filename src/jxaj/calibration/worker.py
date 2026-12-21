@@ -23,8 +23,8 @@ import pandas as pd
 
 from symfluence.core.constants import ModelDefaults
 from symfluence.core.mixins.project import resolve_data_subdir
-
-from .._symfluence_compat import InMemoryModelWorker, WorkerTask
+from symfluence.core.calibration.workers.base_worker import WorkerTask
+from symfluence.core.calibration.workers.inmemory_worker import InMemoryModelWorker
 
 
 def _calibration_slice(worker):
